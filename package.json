@@ -1,0 +1,4 @@
+{"name":"anonchat","version":"1.0.0","type":"module",
+"scripts":{"start":"node --env-file-if-exists=.env server.js"},
+"engines":{"node":">=22.9"},
+"dependencies":{"@libsql/client":"^0.15.0","bcryptjs":"^3.0.2","express":"^5.1.0","socket.io":"^4.8.1"}}
